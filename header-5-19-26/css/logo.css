@@ -1,0 +1,189 @@
+
+
+
+
+.logo {
+    width: auto;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    z-index: 1;
+    overflow: hidden;
+    background: #fff;
+
+    display: flex;
+
+    position: relative;
+}
+
+.logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 28px;
+    width: 100%;
+    height: 100%;
+    transform: skewX(-21deg); 
+    z-index: -1;
+    background: #1C3E50;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.3); 
+}
+
+
+.logo img {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 360px;
+    height: auto;
+    transform: translateY(-50%);
+    margin: 0;
+    padding: 0;
+    z-index: 999;
+}
+
+
+
+.hamburger, .call {
+    width: 48px;
+    height: 48px;
+    margin: 0;
+    padding: 0;
+
+    display: none;
+    align-items: center; 
+    justify-content: center;
+
+    
+
+    border: none;
+
+
+}
+
+.hamburger {
+    background-color: #1C3E50;
+    z-index: 999;
+}
+
+
+.hamburger::before {
+    content: "";
+    width: 36px;
+    height: 36px;
+    background: url("../img/menu.png") no-repeat center;
+    background-size: cover;
+}
+
+
+.call {
+    position: absolute;
+    right: 4px;
+    background-color: #fff;
+}
+
+.call::before {
+    content: "";
+    width: 24px;
+    height: 24px;
+    background: url("../img/phone.png") no-repeat center;
+    background-size: cover;
+
+
+}
+
+
+
+
+.logo {
+    /* border-right: 1px solid #ccc; */
+    width: 520px;
+}
+
+.logo img {
+    left: 70px;
+    width: 330px;
+}
+
+
+@media (max-width: 1792px) {
+
+    .logo {
+        width: 480px;
+    }
+
+    .logo img {
+        left: 70px;
+        width: 315px;
+    }
+
+}
+
+@media (max-width: 1652px) {
+
+
+
+      
+    .logo {
+      width: 415px;
+    }
+
+    .logo img {
+      left: 0px;
+      width: 315px;
+    }
+
+}
+
+@media (max-width: 1512px) {
+	.logo {
+      width: 370px;
+    }
+
+    .logo img {
+      left: 16px;
+      width: 300px;
+    }
+}
+
+@media (max-width: 1312px) {
+
+	
+}
+
+ @media (max-width: 1140px) {
+
+	.logo {
+        flex: 1;
+        min-width: 400px;
+    }
+
+    .logo img {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 300px;
+    }
+ }
+
+
+ @media (max-width: 768px) {
+
+    .hamburger, .call {
+      display: flex;
+    }
+
+ 	.logo {
+      /* background-color: #1C3E50; */
+      width: 100%;
+      display: grid;
+      grid-template-columns: 48px 224px 48px;
+    }
+
+    .logo::before {
+      right: 64px;
+    }
+
+    .logo img {
+        width: 224px;
+    }
+ }

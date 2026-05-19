@@ -1,0 +1,180 @@
+.nav {
+	order: 2;
+	flex: 1;
+
+	height: 100%;  
+	margin: 0;
+	padding: 4px 0 0;
+	box-sizing: border-box;
+
+	display: flex;
+	justify-content: space-evenly;
+
+	background: #fff;
+	
+}
+
+.nav-item {
+	position: relative;
+	width: auto;
+	height: 100%;
+	
+	display: flex;
+	align-items: center;
+	box-shadow: inset 0 0 0 7px transparent;
+}
+
+.nav-link {
+	position: relative;
+	height: 48px;
+
+	margin-bottom: 0;
+	padding-right: 22px;
+
+	color: rgb(40, 40, 40);
+
+	display: flex;
+	align-items: center;
+	white-space: nowrap;
+}
+
+.nav-link::after {
+	content: "";
+	position: absolute;
+	right: 4px; 
+	top: 50%;
+	margin-top: 2px;
+	transform: translateY(-50%); 
+	width: 12px; 
+	height: 12px; 
+	background-image: url('../img/down-chevron.png');
+	background-size: contain;
+	background-repeat: no-repeat;
+	pointer-events: none; 
+
+	opacity: 1;
+	transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.nav-item:hover .nav-link::after {
+	opacity: 1;
+}
+
+.nav-item.is-active {
+	/* box-shadow: inset 0 -7px 0 0 #008094; */
+
+
+	box-shadow: inset 0 -7px 0 0 #cee6ea;
+}
+
+.nav-item.is-active .nav-link {
+	text-decoration: none;
+	/* color: #0d4751; */
+}
+
+.nav-item.is-active .nav-link::after {
+	opacity: 1;
+	transform: translateY(-50%) rotate(180deg);
+}
+
+
+
+
+
+
+
+.nav-link {
+	font-size: 17px;
+}
+
+@media (max-width: 1792px) {
+
+	.nav-link {
+		font-size: 16px;
+	}
+
+}
+
+@media (max-width: 1652px) {
+    .nav-link {
+      	font-size: 16px;
+    }
+}
+
+@media (max-width: 1512px) {
+	.nav-link {
+      font-size: 16px;
+    }
+}
+
+@media (max-width: 1312px) {
+	.nav-link::after {
+        opacity: 0;
+    }
+}
+
+
+ @media (max-width: 1140px) {
+
+
+    .nav {
+        width: 100%;
+        height: 50vh;
+        flex-direction: column;
+        flex: none;
+
+        align-items: center;
+        justify-content: center; 
+
+
+
+        
+        overflow: hidden;
+        background-color: #ccc;
+    }
+
+
+    .nav-item {
+        width: 100%;
+        height: 100%;
+        border-bottom: 1px solid #888;
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav-link {
+        width: 100%;
+        height: 100%;
+
+
+        margin: 0;
+        padding: 0 40px;
+        box-sizing: border-box;
+        
+
+        
+
+        display: flex;
+        align-items: center;
+        color: #333;
+    }
+
+    .nav-link:hover {
+        background-color: #888;
+        border-bottom: auto;
+    }
+
+    .nav-link::after {
+        content: '';
+        display: block;
+        width: 32px;
+        height: 32px;
+        opacity: 1;
+        background-image: url('../arrow-right.png');
+    } 
+
+    .nav-item:hover .nav-link::after {
+        transform: none;
+    }
+
+}
