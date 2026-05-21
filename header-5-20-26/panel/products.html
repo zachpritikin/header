@@ -1,0 +1,264 @@
+
+
+<style>
+    
+    .header__panel--products .header__panel-content {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .header__panel--products .header__panel-column--products {
+        grid-column: span 2;
+    }
+
+
+    .header__panel--products .header__panel-list--products { 
+        grid-auto-flow: column;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(5, 1fr);
+    }
+
+
+        
+    @media (max-width: 1792px) {
+
+    }
+
+    @media (max-width: 1652px) {
+
+    }
+
+    @media (max-width: 1512px) {
+
+    }
+
+
+    @media (max-width: 1312px) {
+
+        
+        .header__panel--products .header__panel-content {
+            grid-template-columns: 1fr 1fr;
+        }	
+        
+       .header__panel--products .header__panel-column--products {
+            grid-column: span 2;
+        }
+
+
+    }
+
+
+
+    @media (max-width: 1140px) {
+        .header__panel--products .header__panel-content {
+            grid-template-columns: 1fr;
+        }	
+        
+        .header__panel--products .header__panel-column--products {
+            grid-column: span 1;
+        }
+
+        .header__panel--products .header__panel-list--products {
+            grid-auto-flow: row;
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(10, 1fr);
+        }
+    }
+
+</style>
+
+
+
+<div id="header-products-panel" class="header__panel header__panel--products">
+
+    <div class="header__panel-content header__panel-content--products">
+
+        <div class="header__panel-column header__panel-column--products">
+            
+            <section class="header__panel-section">
+
+                <div class="header__panel-heading">
+                    <h2>
+                        <a href="#">
+                            Products
+                        </a>
+                    </h2>
+                    <a href="#" aria-label="See all products">
+                        <span>See All</span>
+                    </a> 
+                </div>
+
+                <ul class="header__panel-list header__panel-list--products">
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/shower-door.png" alt="" aria-hidden="true"> 
+                            <span>Shower Doors</span>
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/mirror.png" alt="" aria-hidden="true">
+                            <span>Mirrors</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/closet.png" alt="" aria-hidden="true">
+                            <span>Closet Doors</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/shower-door.png" alt="" aria-hidden="true">
+                            <span>Sliding Doors & Dividers</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/glass-door.png" alt="" aria-hidden="true">
+                            <span>Glass Walls & Hinged Doors</span>
+                        </a>
+                    </li>	
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/shower-door.png" alt="" aria-hidden="true">
+                            <span>Backsplashes</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/glass-railing.png" alt="" aria-hidden="true">
+                            <span>Glass Railings</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/shower-door.png" alt="" aria-hidden="true">
+                            <span>Glass Tables, Table Tops & Shelves</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/shower-door.png" alt="" aria-hidden="true">
+                            <span>Shower Bases</span>
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="#" class="header__panel-icon">
+                            <img src="img/products/shower-door.png" alt="" aria-hidden="true">
+                            <span>Bathtubs</span>
+                        </a>
+                    </li>
+
+                </ul>
+            </section>
+        </div>
+
+        <div class="header__panel-column">
+            <section class="header__panel-section">
+
+                <div class="header__panel-heading">
+                    <h2>
+                        <a href="#">
+                            <span>Featured</span>
+                        </a>
+                    </h2>
+                </div>
+
+                <ul class="header__panel-list">	
+                    <li>
+                        <a href="#">
+                            <span>Artistic Painted Mirrors</span>
+                        </a>
+                    </li>	
+                    <li>
+                        <a href="#">
+                            <span>Kitchen Backsplashes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Home Gym Mirrors</span>
+                        </a>
+                    </li>		
+                    <li>
+                        <a href="#">
+                            <span>Wet Rooms & Water Closets</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Wine Cellars</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </section>
+        </div>
+
+        <div class="header__panel-column">
+            <section class="header__panel-section">
+
+                <div class="header__panel-heading">
+                    <h2>
+                        <a href="#">
+                            <span>Brands</span>
+                        </a>                    
+                    </h2>
+                    <a href="#" aria-hidden="true" tabindex="-1">
+                        <span>See All</span>
+                    </a> 
+                </div>
+
+                <ul class="header__panel-list">
+                    <li>
+                        <a href="#">
+                            <span>Raumplus</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Fleurco</span>
+                        </a>
+                    </li>			
+                </ul>
+            </section>
+
+            <section class="header__panel-section">
+
+                <div class="header__panel-heading">
+                    <h2 class="header__panel-heading--title">
+                        <a href="#">
+                            <span>Care & Maintenance</span>
+                        </a>
+                    </h2>
+                </div>
+
+            </section>
+
+            <section class="header__panel-section">
+                <div class="header__panel-heading">
+                    <h2 class="header__panel-heading--title">
+                        <a href="#">
+                            <span>Product Feature Videos</span>
+                        </a>
+                    </h2>
+                </div>
+            </section>
+        </div>
+
+
+
+    </div>
+
+   
+</div>

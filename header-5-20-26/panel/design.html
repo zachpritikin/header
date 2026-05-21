@@ -1,0 +1,260 @@
+
+
+<style>
+    
+    .header__panel-content--design {
+		grid-template-columns: auto auto;
+	}
+
+	.header__panel-column--design {
+		display: none;
+	}
+
+    .header__panel-list--styles {
+        display: flex;
+        gap: 32px; 
+        margin: 16px 0 0; 
+    }
+
+    .header__panel-list--spaces { 
+        grid-auto-flow: column;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(5, 1fr);
+        grid-column-gap: 100px;
+    }
+        
+    @media (max-width: 1792px) {
+        .header__panel-content--design {
+            grid-template-columns: auto auto;
+        }
+
+    }
+
+    @media (max-width: 1652px) {
+
+        .header__panel-list--styles > :last-child {
+            display: none;
+        }
+
+    }
+
+    @media (max-width: 1512px) {
+
+    }
+
+
+    @media (max-width: 1312px) {
+
+    }
+
+
+
+    @media (max-width: 1140px) {
+        .header__panel-content--design {
+            grid-template-columns: auto;
+        }
+
+        .header__panel-column--design {
+            display: flex;
+        }
+
+        .header__panel-list--styles {
+            display: grid;
+            grid-template-columns: 1fr 1fr; 
+            gap: 32px; 
+            margin: 16px 0 0; 
+        }
+    }
+
+</style>
+
+
+
+<div id="header-design-panel" class="header__panel header__panel--design">
+
+    <div class="header__panel-content header__panel-content--design">
+
+
+        <div class="header__panel-column header__panel-column--design">
+            <section class="header__panel-section">
+
+                 <div class="header__panel-heading">
+                    <h2>
+                        <a href="#">Design</a>
+                    </h2>
+                </div>
+
+                <ul class="header__panel-list">              
+                    <li>
+                        <a href="#" class="header__panel-badge">
+                            <img src="img/menu.png">
+                            <div>
+                                <strong>Discover Unique Styles</strong>
+                                <span>Modern & Classic designs</span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-badge">
+                            <img src="img/lightbulb.png">
+                            <div>
+                                <strong>Ideas & Inspiration</strong>
+                                <span>Ideas for every room in your home</span>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="header__panel-badge">
+                            <img src="img/calendar.png">
+                            <div>
+                                <strong>Free Consultation</strong>
+                                <span>Meet with our design specialists</span>
+                            </div>
+                        </a>
+                    </li>
+
+                </ul>
+            </section>
+        </div>	
+
+
+        <div class="header__panel-column">
+            <section class="header__panel-section">
+
+                <div class="header__panel-heading">
+                    <h2>
+                        <a href="#" aria-label="Design by style">
+                            <span>By Style</span>
+                        </a>
+                    </h2>
+                    <a href="#" aria-label="See all styles">
+                        <span>See All</span>
+                    </a> 
+                </div>
+
+                <ul class="header__panel-list header__panel-list--styles">
+                    <li>
+                        <a href="#" class="header__panel-thumb">
+                            <img src="img/styles/artistic-painted.jpg">                     
+                            <span>Artistic & Painted</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="header__panel-thumb">
+                            <img src="img/styles/etched-sandblasted.jpg">
+                            <span>Etched & Frosted</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="header__panel-thumb">
+                            <img src="img/styles/grid.jpg">
+                            <span>Grid Designs</span>        
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="header__panel-thumb">
+                            <img src="img/styles/ultra-white.jpg">
+                            <span>Ultra White</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="header__panel-thumb">
+                            <img src="img/styles/sculpted.jpg">
+                            <span>Sculpted</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </section>
+        </div>
+
+        <div class="header__panel-column header__panel-column--spaces">
+            <section class="header__panel-section" style="grid-template-columns: auto auto; gap: 0 80px;">
+
+                <div class="header__panel-heading">
+                    <h2>
+                        <a href="#" aria-label="Design by space">
+                            <span>By Space</span>
+                        </a>
+                    </h2>
+                    <a href="#"  aria-label="See all spaces">
+                        <span>See All</span>
+                    </a> 
+                </div>
+
+
+
+                <ul class="header__panel-list header__panel-list--spaces">
+                    <li>
+                        <a href="#">
+                            <span>Bathroom</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Closet</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Home Gym</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Home Office</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Wine Cellar</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Bar</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Living Room</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Dining Room</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Kitchen</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Bedroom</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+    <!--      <div class="header__panel-column">
+            <section class="header__panel-section" style="grid-template-columns: 1fr 1fr">
+                <h2 class="header__panel-heading"><a href="#">Resources</a></h2>
+                <ul class="header__panel-list">
+                    <li><a href="#">Design Tips</a></li>
+
+                </ul>
+            </section>
+        </div> -->
+
+    <!--     <div class="header__panel-column">
+            <img src="img/grid-shower.jpg" style="margin: auto 0;">		
+        </div> -->
+    </div>
+
+
+</div>
